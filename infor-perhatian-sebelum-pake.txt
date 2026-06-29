@@ -1,0 +1,6 @@
+git init
+git add main.py requirements.txt README.md run_mac_m2.sh .gitignore
+git commit -m "Initial commit: two finger blur AI camera"
+git branch -M main
+git remote add origin https://github.com/royandixix/two-finger-blur-ai-camera.git
+git push -u origin main --force
